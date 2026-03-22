@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Full background */
+.main {
+  height: 100vh;
+  background: linear-gradient(135deg, #5fa8d3, #6ee7b7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Overlay text section */
+.overlay {
+  text-align: center;
+}
+
+/* Top text */
+.logo {
+  font-size: 24px;
+  color: white;
+  font-weight: bold;
+}
+
+.welcome {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.role-title {
+  color: white;
+  margin: 20px 0;
+}
+
+/* Cards */
+.card-container {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+}
+
+/* Card design */
+.role-card {
+  background: #ffffff;   /* IMPORTANT */
+  width: 230px;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  color: #222;           /* IMPORTANT (dark text) */
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.role-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Icon */
+.icon {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+/* Colors */
+.blue {
+  color: #2563eb;
+}
+
+.green {
+  color: #16a34a;
+}
+
+.purple {
+  color: #9333ea;
+}
